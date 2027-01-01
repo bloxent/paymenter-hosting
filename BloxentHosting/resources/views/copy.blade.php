@@ -1,0 +1,1 @@
+<button type="button" class="bx-link" x-data="{ done: false }" x-on:click="navigator.clipboard?.writeText(@js((string) $is)).then(() => { done = true; setTimeout(() => done = false, 1500) })" x-text="done ? @js(__('bxhosting::t.copied')) : @js(__('bxhosting::t.copy'))">{{ __('bxhosting::t.copy') }}</button>
